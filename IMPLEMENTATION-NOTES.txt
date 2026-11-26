@@ -1,0 +1,27 @@
+SKYEREX CORPORATION WEBSITE — CONSOLIDATED FINAL UPDATE
+
+Starting point: latest supplied SKYEREX-WEBSITE-FINAL.zip. Existing project structure retained.
+
+SPORTS PAGE (LOCKED)
+- Preserved the existing approved Sports page, product descriptions, testimonials and trade sections.
+- Preserved grade-specific colour selectors and exact product photo mapping in the supplied project.
+- Preserved red seam close-up in the Quality section (separate from the hero collection photograph).
+- Elite: White default / Red; Club: Red default / White; Gold: Pink default / Red / White; Test Special: White default / Red / Pink.
+- WhatsApp product enquiry includes selected grade and colour.
+
+BUSINESS SOLUTIONS
+- Preserved approved headline, positioning, navy/charcoal/blue corporate theme with subtle gold accents, about copy, customer segments and engagement models.
+- Replaced the decorative circular mock-up with a photo-led business/website workspace visual.
+- Expanded WHAT WE DO into six large clickable service cards. Each opens a detailed modal with a separate pictorial for every subcategory and a WhatsApp CTA prefilled with the selected service.
+- Accounting & Finance includes all eight subcategories visible in the agreed service list: Bookkeeping & Accounting; Financial Reporting; Reconciliation & Financial Controls; Accounts Payable & Receivable; Budgeting & Financial Planning; Fixed Asset Accounting; Payroll & Employee Accounting; Accounting Systems & Process Support.
+- Website Design & Development includes the eight agreed groups, including e-commerce, landing pages, responsive design, redesign, maintenance, domain/hosting/business email, and performance/security/SEO setup.
+- Business Automation & AI advertises only the five current capabilities: Business Process Automation; Excel & Python Automation; Document Automation; AI-Powered Business Solutions; Reporting Automation. AI Chatbots & Virtual Assistants, Workflow Integration and Agentic AI Solutions are not advertised as current services.
+- Remaining service cards are expanded using the service scope and categories already agreed in the project context.
+
+TECHNICAL
+- Added responsive, accessible modal interactions (click to open, close button/backdrop/Escape to close).
+- No payment gateway or customer database added. Enquiries remain user-initiated WhatsApp handoffs.
+- Supplied Sports photographs are retained without retouching.
+
+PREVIEW
+Open index.html with Live Server. Test all six Business Solutions cards, mobile layout, and Sports colour selectors before publishing.
